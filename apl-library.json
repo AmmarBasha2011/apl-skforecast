@@ -1,20 +1,20 @@
 {
-  "name": "skforecast",
-  "package": "skforecast",
-  "version": "1.0.0",
-  "title": "مكتبة skforecast — مكتبة skforecast للغة APL للغة APL",
-  "description": "مكتبة skforecast للغة APL. كلمات عربية للغة APL تلف حزمة skforecast.",
-  "entry": "skforecast_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "skforecast"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "skforecast"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-skforecast"
+ "name": "skforecast",
+ "package": "skforecast",
+ "version": "1.0.0",
+ "title": "مكتبة skforecast للغة APL",
+ "description": "مكتبة skforecast للغة APL. كلمات عربية للغة APL تلف حزمة skforecast.",
+ "entry": "skforecast_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "skforecast"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "skforecast"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-skforecast"
 }
